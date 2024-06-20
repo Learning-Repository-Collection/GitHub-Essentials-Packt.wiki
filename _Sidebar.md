@@ -2,5 +2,5 @@
 I am a sidebar
 
 * [[Installation]]
-> * [[Installation#contribute]]
+  * [[Installation#contribute]]
 * [link to repository](https://github.com/chowdhuryj-github/GitHub-Essentials-Packt)
